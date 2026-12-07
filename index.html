@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Delizia Culinaria</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #f5f7fa, #e8e9eb);
+            color: #2c2c2c;
+            line-height: 1.6;
+        }
+        .container { max-width: 960px; margin: 0 auto; padding: 2rem; }
+        header {
+            text-align: center;
+            padding: 4rem 0 2rem;
+            border-bottom: 1px solid #d1d5db;
+        }
+        header h1 { font-size: 2.8rem; color: #b3402d; margin-bottom: .5rem; }
+        header p { font-size: 1.1rem; color: #6b7280; }
+        .hero {
+            text-align: center;
+            padding: 3rem 0;
+            background: url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200&q=80') center/cover;
+            color: #fff;
+            position: relative;
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,.5);
+        }
+        .hero h2 { position: relative; font-size: 2rem; }
+        .cta {
+            text-align: center;
+            padding: 3rem 0;
+        }
+        .cta a {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            background: #b3402d;
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 9999px;
+            transition: background .3s;
+        }
+        .cta a:hover { background: #8fca22; }
+        section { padding: 3rem 0; }
+        .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap: 1.5rem; }
+        .service-card {
+            background: #fff;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,.05);
+            text-align: center;
+        }
+        .service-card h3 { color: #b3402d; margin-bottom: .5rem; }
+        .service-card p { color: #6b7280; font-size: .9rem; }
+        footer {
+            background: #2c2c2c;
+            color: #fff;
+            text-align: center;
+            padding: 2rem 0;
+            font-size: .9rem;
+        }
+        @media (max-width: 600px) {
+            header h1 { font-size: 2rem; }
+            .hero h2 { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Delizia Culinaria</h1>
+            <p>Premium culinary experiences crafted with passion</p>
+        </header>
+        <section class="hero">
+            <h2>Discover the Flavors of Passion</h2>
+        </section>
+        <section class="cta">
+            <a href="#services">Explore Our Offerings</a>
+        </section>
+        <section id="services">
+            <h2 style="text-align:center; margin-bottom:2rem; color:#b3402d;">Our Services</h2>
+            <div class="services">
+                <div class="service-card">
+                    <h3>Private Chef &bull; Events</h3>
+                    <p>Tailored menus and bespoke culinary experiences for intimate gatherings.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Catering &bull; Deliveries</h3>
+                    <p>Signature dishes delivered fresh to your door with care and elegance.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Workshops &bull; Classes</h3>
+                    <p>Learn the art of cooking from our expert chefs in hands-on sessions.</p>
+                </div>
+            </div>
+        </section>
+        <section>
+            <h2 style="text-align:center; margin-bottom:2rem; color:#b3402d;">Get in Touch</h2>
+            <p style="text-align:center; color:#6b7280;">
+                Email: <a href="mailto:hello@delizia.com" style="color:#b3402d;">hello@delizia.com</a><br>
+                Phone: +1 (555) 123-4567
+            </p>
+        </section>
+    </div>
+    <footer>
+        &copy; 2024 Delizia Culinaria. All rights reserved.
+    </footer>
+</body>
+</html>
