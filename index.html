@@ -1,118 +1,185 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Welcome to Delizia Culinaria</title>
+    <title>Dapur Bu Sari Surabaya</title>
+    <script src="https://cdn.tailwindcss.com"></script>
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+        
+        :root {
+            --terracotta: #d97706;
+            --cream: #fef3c7;
+            --amber-light: #fde68a;
+        }
+        
         body {
-            font-family: 'Georgia', serif;
-            background: linear-gradient(135deg, #f5f7fa, #e8e9eb);
-            color: #2c2c2c;
-            line-height: 1.6;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(180deg, #fefDF0 0%, #ffffff 100%);
         }
-        .container { max-width: 960px; margin: 0 auto; padding: 2rem; }
-        header {
-            text-align: center;
-            padding: 4rem 0 2rem;
-            border-bottom: 1px solid #d1d5db;
-        }
-        header h1 { font-size: 2.8rem; color: #b3402d; margin-bottom: .5rem; }
-        header p { font-size: 1.1rem; color: #6b7280; }
-        .hero {
-            text-align: center;
-            padding: 3rem 0;
-            background: url('https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200&q=80') center/cover;
-            color: #fff;
-            position: relative;
-        }
-        .hero::after {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: rgba(0,0,0,.5);
-        }
-        .hero h2 { position: relative; font-size: 2rem; }
-        .cta {
-            text-align: center;
-            padding: 3rem 0;
-        }
-        .cta a {
-            display: inline-block;
-            padding: 1rem 2.5rem;
-            background: #b3402d;
-            color: #fff;
-            text-decoration: none;
-            font-size: 1.2rem;
-            font-weight: bold;
-            border-radius: 9999px;
-            transition: background .3s;
-        }
-        .cta a:hover { background: #8fca22; }
-        section { padding: 3rem 0; }
-        .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px,1fr)); gap: 1.5rem; }
-        .service-card {
-            background: #fff;
-            padding: 1.5rem;
-            border-radius: 8px;
-            box-shadow: 0 2px 6px rgba(0,0,0,.05);
-            text-align: center;
-        }
-        .service-card h3 { color: #b3402d; margin-bottom: .5rem; }
-        .service-card p { color: #6b7280; font-size: .9rem; }
-        footer {
-            background: #2c2c2c;
-            color: #fff;
-            text-align: center;
-            padding: 2rem 0;
-            font-size: .9rem;
-        }
-        @media (max-width: 600px) {
-            header h1 { font-size: 2rem; }
-            .hero h2 { font-size: 1.5rem; }
+        
+        .terracotta { color: #d97706; }
+        .bg-terracotta { background-color: #d97706; }
+        .border-terracotta { border-color: #d97706; }
+        .hover\:bg-terracotta:hover { background-color: #d97706; }
+        .text-terracotta { color: #d97706; }
+        
+        .card-shadow {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>Delizia Culinaria</h1>
-            <p>Premium culinary experiences crafted with passion</p>
+    <div class="min-h-screen bg-white">
+        <!-- Header -->
+        <header class="bg-gradient-to-r from-amber-50 to-terracotta/5 py-8">
+            <div class="container mx-auto px-4 text-center">
+                <h1 class="text-4xl font-bold text-terracotta mb-2">Dapur Bu Sari Surabaya</h1>
+                <p class="text-lg text-gray-600">Masakan Rumahan Autentik</p>
+            </div>
         </header>
-        <section class="hero">
-            <h2>Discover the Flavors of Passion</h2>
-        </section>
-        <section class="cta">
-            <a href="#services">Explore Our Offerings</a>
-        </section>
-        <section id="services">
-            <h2 style="text-align:center; margin-bottom:2rem; color:#b3402d;">Our Services</h2>
-            <div class="services">
-                <div class="service-card">
-                    <h3>Private Chef &bull; Events</h3>
-                    <p>Tailored menus and bespoke culinary experiences for intimate gatherings.</p>
+
+        <!-- Hero Section -->
+        <section class="py-12 px-4">
+            <div class="container mx-auto max-w-4xl">
+                <div class="text-center mb-12">
+                    <div class="inline-block bg-amber-light bg-terracotta px-4 py-2 rounded-full mb-4">
+                        <span class="bg-terracotta text-white text-sm font-semibold px-3 py-1 rounded">
+                            Kuota Hari Ini Terbatas
+                        </span>
+                    </div>
+                    <p class="text-gray-700 text-lg max-w-2xl mx-auto">
+                        Sistem Pre-Order (PO) & Kuota Harian Terbatas<br>
+                        <span class="text-terracotta font-semibold">Maks 25 porsi/hari</span> | PO Tutup jam 19.00 WIB
+                    </p>
                 </div>
-                <div class="service-card">
-                    <h3>Catering &bull; Deliveries</h3>
-                    <p>Signature dishes delivered fresh to your door with care and elegance.</p>
-                </div>
-                <div class="service-card">
-                    <h3>Workshops &bull; Classes</h3>
-                    <p>Learn the art of cooking from our expert chefs in hands-on sessions.</p>
+
+                <!-- Menu Cards -->
+                <div class="space-y-8">
+                    <!-- Menu Item 1 -->
+                    <div class="bg-white rounded-xl shadow-lg card-shadow border border-gray-100 p-6 md:p-8 hover:shadow-xl transition-shadow">
+                        <div class="flex flex-col md:flex-row items-start gap-6">
+                            <div class="flex-1">
+                                <h2 class="text-2xl font-bold text-terracotta mb-3">1. Nasi Empal Suwir Kemangi</h2>
+                                <p class="text-gray-600 mb-4 leading-relaxed">
+                                    Nasi empal dengan suwir ayam kemangi yang autentik, rasa pedas dengan aroma khas
+                                </p>
+                                <div class="flex items-center gap-4 mb-4">
+                                    <span class="text-3xl font-bold text-terracotta">Rp 28.000</span>
+                                </div>
+                                <a href="https://wa.me/6281234567890?text=Halo%20Bu%20Sari%20saya%20ingin%20pesan%20Nasi%20Empal%20Suwir%20Kemangi%20sebanyak%201%20porsi.%20Kuota%20hari%20ini%20masih%20tersedia%3F" 
+                                   target="_blank" 
+                                   class="inline-block bg-green-500 hover:bg-green-600 text-white font-semibold px-6 py-3 rounded-full transition-colors duration-200">
+                                    Pesan via WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu Item 2 -->
+                    <div class="bg-white rounded-xl shadow-lg card-shadow border border-gray-100 p-6 md:p-8 hover:shadow-xl transition-shadow">
+                        <div class="flex flex-col md:flex-row items-start gap-6">
+                            <div class="flex-1">
+                                <h2 class="text-2xl font-bold text-terracotta mb-3">2. Ayam Bakar Bumbu Rujak</h2>
+                                <p class="text-gray-600 mb-4 leading-relaxed">
+                                    Ayam bakar dengan bumbu rujak khas Surabaya, sensasi pedas asam yang menggugah selera
+                                </p>
+                                <div class="flex items-center gap-4 mb-4">
+                                    <span class="text-3xl font-bold text-terracotta">Rp 25.000</span>
+                                </div>
+                                <a href="https://wa.me/6281234567890?text=Halo%20Bu%20Sari%20saya%20ingin%20pesan%20Ayam%20Bakar%20Bumbu%20Rujak%20sebanyak%201%20porsi.%20Kuota%20hari%20ini%20masih%20tersedia%3F" 
+                                   target="_blank" 
+                                   class="inline-block bg-green-500 hover:bg-green-600 text-white font-semibold px-6 py-3 rounded-full transition-colors duration-200">
+                                    Pesan via WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu Item 3 -->
+                    <div class="bg-white rounded-xl shadow-lg card-shadow border border-gray-100 p-6 md:p-8 hover:shadow-xl transition-shadow">
+                        <div class="flex flex-col md:flex-row items-start gap-6">
+                            <div class="flex-1">
+                                <h2 class="text-2xl font-bold text-terracotta mb-3">3. Garang Asem Ayam Kampung</h2>
+                                <p class="text-gray-600 mb-4 leading-relaxed">
+                                    Garang asem dengan ayam kampung, kuah pedas asam yang hangatkan tubuh
+                                </p>
+                                <div class="flex items-center gap-4 mb-4">
+                                    <span class="text-3xl font-bold text-terracotta">Rp 30.000</span>
+                                </div>
+                                <a href="https://wa.me/6281234567890?text=Halo%20Bu%20Sari%20saya%20ingin%20pesan%20Garang%20Asem%20Ayam%20Kampung%20sebanyak%201%20porsi.%20Kuota%20hari%20ini%20masih%20tersedia%3F" 
+                                   target="_blank" 
+                                   class="inline-block bg-green-500 hover:bg-green-600 text-white font-semibold px-6 py-3 rounded-full transition-colors duration-200">
+                                    Pesan via WhatsApp
+                                </a>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
-        <section>
-            <h2 style="text-align:center; margin-bottom:2rem; color:#b3402d;">Get in Touch</h2>
-            <p style="text-align:center; color:#6b7280;">
-                Email: <a href="mailto:hello@delizia.com" style="color:#b3402d;">hello@delizia.com</a><br>
-                Phone: +1 (555) 123-4567
-            </p>
+
+        <!-- Info Section -->
+        <section class="py-12 px-4 bg-amber-50/50">
+            <div class="container mx-auto max-w-4xl">
+                <h2 class="text-3xl font-bold text-center text-terracotta mb-8">Informasi Penting</h2>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-white rounded-xl p-6 card-shadow">
+                        <h3 class="text-xl font-semibold text-terracotta mb-4">Area Pengiriman</h3>
+                        <p class="text-gray-600">
+                            <span class="font-medium">Wonokromo & Surabaya Selatan</span><br>
+                            Kurir Instan / Ambil di Tempat
+                        </p>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl p-6 card-shadow">
+                        <h3 class="text-xl font-semibold text-terracotta mb-4">Jam & Kuota</h3>
+                        <p class="text-gray-600">
+                            <span class="font-medium">PO Tutup: 19.00 WIB</span><br>
+                            <span class="font-medium text-terracotta">Max: 25 porsi/hari</span>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="text-center mt-12">
+                    <a href="https://wa.me/6281234567890?text=Halo%20Bu%20Sari%20saya%20ingin%20bertanya%20tentang%20pre-order%20makanan%20Dapur%20Bu%20Sari.%20Terima%20kasih!" 
+                       target="_blank" 
+                       class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold px-8 py-4 rounded-full text-lg shadow-lg hover:shadow-xl transition-all duration-200">
+                        Hubungi Kami via WhatsApp
+                    </a>
+                </div>
+            </div>
         </section>
+
+        <!-- Footer -->
+        <footer class="bg-terracotta text-white py-8">
+            <div class="container mx-auto px-4 text-center">
+                <p class="text-sm opacity-90">
+                    &copy; 2024 Dapur Bu Sari Surabaya. Semua hak dilindungi.
+                </p>
+                <p class="text-sm opacity-80 mt-2">
+                    WhatsApp: <a href="https://wa.me/6281234567890" class="underline hover:text-amber-300">6281234567890</a>
+                </p>
+            </div>
+        </footer>
     </div>
-    <footer>
-        &copy; 2024 Delizia Culinaria. All rights reserved.
-    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const now = new Date();
+            const hours = now.getHours();
+            const minutes = now.getMinutes();
+            const cutoff = hours * 60 + minutes;
+            
+            const badge = document.querySelector('.bg-terracotta');
+            if (badge && cutoff >= 19 * 60) {
+                badge.textContent = 'PO TUTUP - Buka Besok!';
+                badge.classList.add('bg-red-500');
+                badge.classList.remove('bg-terracotta');
+            }
+        });
+    </script>
 </body>
 </html>
