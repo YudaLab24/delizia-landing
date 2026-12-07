@@ -3,183 +3,115 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dapur Bu Sari Surabaya</title>
+    <title>Dapur Bu Sari Surabaya - Masakan Rumahan Autentik</title>
     <script src="https://cdn.tailwindcss.com"></script>
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
-        
-        :root {
-            --terracotta: #d97706;
-            --cream: #fef3c7;
-            --amber-light: #fde68a;
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        terracotta: '#e07a5f',
+                        amber: '#f4a261',
+                        cream: '#fdf6f0'
+                    }
+                }
+            }
         }
-        
-        body {
-            font-family: 'Poppins', sans-serif;
-            background: linear-gradient(180deg, #fefDF0 0%, #ffffff 100%);
-        }
-        
-        .terracotta { color: #d97706; }
-        .bg-terracotta { background-color: #d97706; }
-        .border-terracotta { border-color: #d97706; }
-        .hover\:bg-terracotta:hover { background-color: #d97706; }
-        .text-terracotta { color: #d97706; }
-        
-        .card-shadow {
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-        }
-    </style>
+    </script>
 </head>
-<body>
-    <div class="min-h-screen bg-white">
-        <!-- Header -->
-        <header class="bg-gradient-to-r from-amber-50 to-terracotta/5 py-8">
-            <div class="container mx-auto px-4 text-center">
-                <h1 class="text-4xl font-bold text-terracotta mb-2">Dapur Bu Sari Surabaya</h1>
-                <p class="text-lg text-gray-600">Masakan Rumahan Autentik</p>
+<body class="bg-cream text-gray-800 font-sans min-h-screen">
+    <div class="max-w-4xl mx-auto px-4 py-8">
+        <header class="text-center mb-8">
+            <h1 class="text-4xl font-bold text-terracotta mb-2">Dapur Bu Sari Surabaya</h1>
+            <p class="text-lg text-gray-600">Masakan Rumahan Autentik</p>
+            <div class="inline-block mt-2 px-3 py-1 bg-terracotta text-white text-sm font-semibold rounded">
+                Kuota Hari Ini Terbatas
             </div>
         </header>
 
-        <!-- Hero Section -->
-        <section class="py-12 px-4">
-            <div class="container mx-auto max-w-4xl">
-                <div class="text-center mb-12">
-                    <div class="inline-block bg-amber-light bg-terracotta px-4 py-2 rounded-full mb-4">
-                        <span class="bg-terracotta text-white text-sm font-semibold px-3 py-1 rounded">
-                            Kuota Hari Ini Terbatas
-                        </span>
+        <section class="mb-8">
+            <h2 class="text-2xl font-semibold text-terracotta mb-4">Menu Hari Ini</h2>
+            <div class="space-y-4">
+                <div class="border border-amber rounded-lg p-4 bg-white shadow-sm">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h3 class="font-bold text-lg">Nasi Empal Suwir Kemangi</h3>
+                            <p class="text-gray-600">Empal ayam suwir dengan kemangi segar, disajikan dengan nasi putih putih</p>
+                        </div>
+                        <div class="text-right">
+                            <p class="text-xl font-bold text-terracotta mb-2">Rp 28.000</p>
+                            <p class="text-sm text-gray-500 mb-2">Maks 25 porsi | PO tutup 19.00 WIB</p>
+                            <a href="https://wa.me/6281234567890?text=Halo%20Bu%20Sari%2C%20saya%20ingin%20pesan%20Nasi%20Empal%20Suwir%20Kemangi%20jml%201%20porsi" 
+                               target="_blank" 
+                               class="inline-block px-4 py-2 bg-terracotta text-white text-sm font-semibold rounded hover:bg-terracotta/90 transition">
+                                Pesan via WhatsApp
+                            </a>
+                        </div>
                     </div>
-                    <p class="text-gray-700 text-lg max-w-2xl mx-auto">
-                        Sistem Pre-Order (PO) & Kuota Harian Terbatas<br>
-                        <span class="text-terracotta font-semibold">Maks 25 porsi/hari</span> | PO Tutup jam 19.00 WIB
-                    </p>
                 </div>
 
-                <!-- Menu Cards -->
-                <div class="space-y-8">
-                    <!-- Menu Item 1 -->
-                    <div class="bg-white rounded-xl shadow-lg card-shadow border border-gray-100 p-6 md:p-8 hover:shadow-xl transition-shadow">
-                        <div class="flex flex-col md:flex-row items-start gap-6">
-                            <div class="flex-1">
-                                <h2 class="text-2xl font-bold text-terracotta mb-3">1. Nasi Empal Suwir Kemangi</h2>
-                                <p class="text-gray-600 mb-4 leading-relaxed">
-                                    Nasi empal dengan suwir ayam kemangi yang autentik, rasa pedas dengan aroma khas
-                                </p>
-                                <div class="flex items-center gap-4 mb-4">
-                                    <span class="text-3xl font-bold text-terracotta">Rp 28.000</span>
-                                </div>
-                                <a href="https://wa.me/6281234567890?text=Halo%20Bu%20Sari%20saya%20ingin%20pesan%20Nasi%20Empal%20Suwir%20Kemangi%20sebanyak%201%20porsi.%20Kuota%20hari%20ini%20masih%20tersedia%3F" 
-                                   target="_blank" 
-                                   class="inline-block bg-green-500 hover:bg-green-600 text-white font-semibold px-6 py-3 rounded-full transition-colors duration-200">
-                                    Pesan via WhatsApp
-                                </a>
-                            </div>
+                <div class="border border-amber rounded-lg p-4 bg-white shadow-sm">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h3 class="font-bold text-lg">Ayam Bakar Bumbu Rujak</h3>
+                            <p class="text-gray-600">Ayam bakar dengan bumbu rujak khas Surabaya, pedas manis dengan aroma khas</p>
+                        </div>
+                        <div class="text-right">
+                            <p class="text-xl font-bold text-terracotta mb-2">Rp 25.000</p>
+                            <p class="text-sm text-gray-500 mb-2">Maks 25 porsi | PO tutup 19.00 WIB</p>
+                            <a href="https://wa.me/6281234567890?text=Halo%20Bu%20Sari%2C%20saya%20ingin%20pesan%20Ayam%20Bakar%20Bumbu%20Rujak%20jml%201%20porsi" 
+                               target="_blank" 
+                               class="inline-block px-4 py-2 bg-terracotta text-white text-sm font-semibold rounded hover:bg-terracotta/90 transition">
+                                Pesan via WhatsApp
+                            </a>
                         </div>
                     </div>
+                </div>
 
-                    <!-- Menu Item 2 -->
-                    <div class="bg-white rounded-xl shadow-lg card-shadow border border-gray-100 p-6 md:p-8 hover:shadow-xl transition-shadow">
-                        <div class="flex flex-col md:flex-row items-start gap-6">
-                            <div class="flex-1">
-                                <h2 class="text-2xl font-bold text-terracotta mb-3">2. Ayam Bakar Bumbu Rujak</h2>
-                                <p class="text-gray-600 mb-4 leading-relaxed">
-                                    Ayam bakar dengan bumbu rujak khas Surabaya, sensasi pedas asam yang menggugah selera
-                                </p>
-                                <div class="flex items-center gap-4 mb-4">
-                                    <span class="text-3xl font-bold text-terracotta">Rp 25.000</span>
-                                </div>
-                                <a href="https://wa.me/6281234567890?text=Halo%20Bu%20Sari%20saya%20ingin%20pesan%20Ayam%20Bakar%20Bumbu%20Rujak%20sebanyak%201%20porsi.%20Kuota%20hari%20ini%20masih%20tersedia%3F" 
-                                   target="_blank" 
-                                   class="inline-block bg-green-500 hover:bg-green-600 text-white font-semibold px-6 py-3 rounded-full transition-colors duration-200">
-                                    Pesan via WhatsApp
-                                </a>
-                            </div>
+                <div class="border border-amber rounded-lg p-4 bg-white shadow-sm">
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <h3 class="font-bold text-lg">Garang Asem Ayam Kampung</h3>
+                            <p class="text-gray-600">Ayam garang asem tradisional dengan kuah yang segar dan gurih</p>
                         </div>
-                    </div>
-
-                    <!-- Menu Item 3 -->
-                    <div class="bg-white rounded-xl shadow-lg card-shadow border border-gray-100 p-6 md:p-8 hover:shadow-xl transition-shadow">
-                        <div class="flex flex-col md:flex-row items-start gap-6">
-                            <div class="flex-1">
-                                <h2 class="text-2xl font-bold text-terracotta mb-3">3. Garang Asem Ayam Kampung</h2>
-                                <p class="text-gray-600 mb-4 leading-relaxed">
-                                    Garang asem dengan ayam kampung, kuah pedas asam yang hangatkan tubuh
-                                </p>
-                                <div class="flex items-center gap-4 mb-4">
-                                    <span class="text-3xl font-bold text-terracotta">Rp 30.000</span>
-                                </div>
-                                <a href="https://wa.me/6281234567890?text=Halo%20Bu%20Sari%20saya%20ingin%20pesan%20Garang%20Asem%20Ayam%20Kampung%20sebanyak%201%20porsi.%20Kuota%20hari%20ini%20masih%20tersedia%3F" 
-                                   target="_blank" 
-                                   class="inline-block bg-green-500 hover:bg-green-600 text-white font-semibold px-6 py-3 rounded-full transition-colors duration-200">
-                                    Pesan via WhatsApp
-                                </a>
-                            </div>
+                        <div class="text-right">
+                            <p class="text-xl font-bold text-terracotta mb-2">Rp 30.000</p>
+                            <p class="text-sm text-gray-500 mb-2">Maks 25 porsi | PO tutup 19.00 WIB</p>
+                            <a href="https://wa.me/6281234567890?text=Halo%20Bu%20Sari%2C%20saya%20ingin%20pesan%20Garang%20Asem%20Ayam%20Kampung%20jml%201%20porsi" 
+                               target="_blank" 
+                               class="inline-block px-4 py-2 bg-terracotta text-white text-sm font-semibold rounded hover:bg-terracotta/90 transition">
+                                Pesan via WhatsApp
+                            </a>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Info Section -->
-        <section class="py-12 px-4 bg-amber-50/50">
-            <div class="container mx-auto max-w-4xl">
-                <h2 class="text-3xl font-bold text-center text-terracotta mb-8">Informasi Penting</h2>
-                
-                <div class="grid md:grid-cols-2 gap-8">
-                    <div class="bg-white rounded-xl p-6 card-shadow">
-                        <h3 class="text-xl font-semibold text-terracotta mb-4">Area Pengiriman</h3>
-                        <p class="text-gray-600">
-                            <span class="font-medium">Wonokromo & Surabaya Selatan</span><br>
-                            Kurir Instan / Ambil di Tempat
-                        </p>
-                    </div>
-                    
-                    <div class="bg-white rounded-xl p-6 card-shadow">
-                        <h3 class="text-xl font-semibold text-terracotta mb-4">Jam & Kuota</h3>
-                        <p class="text-gray-600">
-                            <span class="font-medium">PO Tutup: 19.00 WIB</span><br>
-                            <span class="font-medium text-terracotta">Max: 25 porsi/hari</span>
-                        </p>
-                    </div>
-                </div>
+        <section class="mb-8 text-center">
+            <h2 class="text-2xl font-semibold text-terracotta mb-4">Lokasi Pengiriman</h2>
+            <p class="text-gray-600"><strong>Wonokromo & Surabaya Selatan</strong></p>
+            <p class="text-gray-500">Kurir Instan / Ambil di Tempat</p>
+        </section>
 
-                <div class="text-center mt-12">
-                    <a href="https://wa.me/6281234567890?text=Halo%20Bu%20Sari%20saya%20ingin%20bertanya%20tentang%20pre-order%20makanan%20Dapur%20Bu%20Sari.%20Terima%20kasih!" 
-                       target="_blank" 
-                       class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold px-8 py-4 rounded-full text-lg shadow-lg hover:shadow-xl transition-all duration-200">
-                        Hubungi Kami via WhatsApp
-                    </a>
-                </div>
+        <section class="mb-8 text-center">
+            <h2 class="text-2xl font-semibold text-terracotta mb-4">Hubungi Kami</h2>
+            <div class="flex justify-center items-center gap-4 text-gray-600">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
+                <span class="text-2xl font-bold">0812-3456-7890</span>
+            </div>
+            <div class="mt-4">
+                <a href="https://wa.me/6281234567890" target="_blank" class="inline-block px-6 py-3 bg-green-500 text-white font-semibold rounded-full shadow-lg hover:bg-green-600 transition">
+                    Pesan via WhatsApp
+                </a>
             </div>
         </section>
 
-        <!-- Footer -->
-        <footer class="bg-terracotta text-white py-8">
-            <div class="container mx-auto px-4 text-center">
-                <p class="text-sm opacity-90">
-                    &copy; 2024 Dapur Bu Sari Surabaya. Semua hak dilindungi.
-                </p>
-                <p class="text-sm opacity-80 mt-2">
-                    WhatsApp: <a href="https://wa.me/6281234567890" class="underline hover:text-amber-300">6281234567890</a>
-                </p>
-            </div>
+        <footer class="text-center text-gray-500 text-sm mt-12 py-6 border-t border-amber">
+            <p>&copy; 2024 Dapur Bu Sari Surabaya. Semua hak dilindungi.</p>
         </footer>
     </div>
-
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
-            const now = new Date();
-            const hours = now.getHours();
-            const minutes = now.getMinutes();
-            const cutoff = hours * 60 + minutes;
-            
-            const badge = document.querySelector('.bg-terracotta');
-            if (badge && cutoff >= 19 * 60) {
-                badge.textContent = 'PO TUTUP - Buka Besok!';
-                badge.classList.add('bg-red-500');
-                badge.classList.remove('bg-terracotta');
-            }
-        });
-    </script>
 </body>
 </html>
